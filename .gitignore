@@ -15,7 +15,8 @@
 /AGENTS.md
 /CLAUDE.md
 /bootstrap/ssr
-/docs/
+/docs/brd.md
+/docs/prd.md
 /node_modules
 /public/build
 /public/hot
